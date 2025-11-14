@@ -1,0 +1,172 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    color: #3b2414;             
+    background-color: #fff7f0;  
+    text-align: center;
+    margin: 40px;
+}
+
+
+h1 {
+    font-weight: 700;
+    color: #2b1d17;
+    background-color: #f3dfc1;
+    margin: 30px 0;
+    padding: 10px;
+}
+
+p {
+    font-weight: 300;
+    color: #3b2414;
+    margin-bottom: 15px;
+}
+
+
+strong {
+    font-weight: 700;
+    color: #1f130f;
+}
+
+em {
+    font-style: italic;
+    color: #5a3420;
+}
+
+span {
+    color: #b34725;
+    font-weight: 500;
+}
+
+
+ul, ol {
+    display: inline-block;
+    text-align: left;
+    padding: 15px 30px;
+    margin: 15px auto;
+    background-color: #ffefe0;
+    list-style-position: inside;
+}
+
+ol {
+    background-color: #f3e6da;
+}
+
+
+body ul li { color: #3b2414; }
+body ol li { color: #4a2b1a; }
+body p span { color: #b34725; }
+body ul li em { color: #5a3420; }
+
+
+form {
+    background-color: #f3e6da;
+    color: #3b2414;
+    display: inline-block;
+    text-align: left;
+    margin-top: 40px;
+    padding: 20px;
+    border-radius: 4px;
+}
+
+fieldset {
+    background-color: #fff7f0;
+    border: 1px solid #b34725;
+    padding: 15px;
+}
+
+legend {
+    font-weight: 700;
+    color: #3b2414;
+    background-color: #f0e0d3;
+    padding: 5px 10px;
+}
+
+
+label {
+    display: block;
+    font-weight: 500;
+    color: #3b2414;
+    margin-bottom: 5px;
+}
+
+input, select {
+    display: block;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 300;
+    color: #3b2414;
+    background-color: #ffffff;
+    padding: 6px;
+    margin-bottom: 15px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+datalist { display: none; }
+
+option { color: #3b2414; background-color: #ffffff; }
+
+button {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    color: #ffffff;
+    background-color: #b34725;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #8c321a;
+}
+
+table#raspored {
+    width: 80%;                 
+    margin: 20px auto;          
+    border-collapse: collapse;  
+    border-radius: 8px;        
+    overflow: hidden;           
+    height: auto;              
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    background-color: #fffdfa;
+}
+
+
+table.schedule th,
+table.schedule td {
+    border: 1px solid #e6c9b0;  
+    padding: 10px 12px;        
+    text-align: left;
+    vertical-align: middle;
+    font-weight: 500;
+}
+
+
+table.schedule thead th {
+    background-color: #f3dfc1;
+    color: #2b1d17;
+    height: 48px;              
+}
+
+
+#raspored .time {
+    width: 100px;              
+    text-align: center;
+    font-weight: 700;
+}
+
+
+table.schedule tbody tr:nth-child(odd) td {
+    background-color: #fff7f0;
+}
+
+
+table.schedule thead tr th:nth-child(2) {
+    font-style: italic;
+}
+
+
+table.schedule tbody tr td[colspan] {
+    font-weight: 600;
+}

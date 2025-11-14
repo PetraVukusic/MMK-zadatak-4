@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Festival čokolade 2025</title>
+</head>
+<body>
+
+    <h1>Festival čokolade 2025</h1>
+
+    <p>
+        Dobrodošli na <strong>Festival čokolade</strong> – najslađi događaj godine
+        posvećen <em>okusima, umjetnosti</em> i kulturi čokolade.  
+        Upoznajte majstore slastičarstva, otkrijte nove arome i naučite
+        kako nastaje savršena čokolada s udjelom kakaa od 70<sup>%</sup> i više.
+        Čak i obična voda (H<sub>2</sub>O) ima važnu ulogu u osvježavanju nepca između degustacija.
+    </p>
+
+    <h1>Program festivala</h1>
+
+    <p><strong>Glavne aktivnosti koje vas očekuju:</strong></p>
+    <ul>
+        <li>Vođene degustacije tamne, mliječne i bijele čokolade</li>
+        <li>Radionice izrade čokolade za <span>početnike</span></li>
+        <li>Predavanja o <em>povijesti</em> i uzgoju kakaovca i održivoj proizvodnji</li>
+    </ul>
+
+    <section>
+      <h2>Raspored</h2>
+
+      <table id="raspored" class="schedule">
+        <thead>
+          <tr>
+            <th rowspan="2">Vrijeme</th>
+            <th colspan="2">Događaj</th>
+            <th rowspan="2">Lokacija</th>
+          </tr>
+          <tr>
+            <th>Radionice</th>
+            <th>Predavanja</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="time">10:00</td>
+            <td>Izrada pralina</td>
+            <td>Povijest kakaa</td>
+            <td rowspan="2">Glavna dvorana</td>
+          </tr>
+          <tr>
+            <td class="time">11:30</td>
+            <td colspan="2">Vođena degustacija: Tamna čokolada (70%+)</td>
+          </tr>
+          <tr>
+            <td class="time">14:00</td>
+            <td>Spoj s vinom</td>
+            <td>Održiva proizvodnja kakaovca</td>
+            <td>Radionica A</td>
+          </tr>
+          <tr>
+            <td class="time">16:00</td>
+            <td colspan="2">Panel: Trendovi u čokoladi</td>
+            <td>Panel prostor</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <h1>Prijava na festival</h1>
+
+    <p>
+        Ispunite obrazac za prijavu kako biste osigurali svoje mjesto na radionicama
+        i degustacijama tijekom <strong>Festival čokolade 2025</strong>.
+    </p>
+
+    <form>
+        <fieldset>
+            <legend>Prijavni obrazac</legend>
+                <label for="ime">Ime i prezime</label>
+                <input id="ime" name="ime" type="text" placeholder="Unesite ime i prezime">
+                <label for="email">E-mail adresa</label>
+                <input id="email" name="email" type="email" placeholder="ime.prezime@example.com">
+                <label for="radionica">Odaberite radionicu</label>
+                <select id="radionica" name="radionica">
+                    <option value="praline">Izrada pralina</option>
+                    <option value="degustacija">Vođena degustacija</option>
+                    <option value="parovi">Spajanje čokolade s vinom i kavom</option>
+                    <option value="kakao">Tajne uzgoja kakaovca</option>
+                </select>
+                <label for="stil">Omiljeni tip čokolade</label>
+                <input id="stil" name="stil" type="text" placeholder="Odaberite ili upišite tip" list="stilovi">
+                <datalist id="stilovi">
+                    <option value="Tamna 70%">
+                    <option value="Mliječna">
+                    <option value="Bijela">
+                    <option value="S orašastim plodovima">
+                </datalist>
+                <button type="submit" value="posalji">Pošalji prijavu</button>
+        </fieldset>
+    </form>
+
+</body>
+</html>
